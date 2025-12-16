@@ -1,0 +1,138 @@
+.header {
+    height: 250px;
+    width: 100%;
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    align-items: center;
+}
+.indyImg {
+    width: auto;
+    height: 550px;
+    position: absolute;
+    right: 40px;
+    top:40px;
+}
+.title {
+    font-size: 100px;
+    display: inline-block;
+}
+
+.table-of-contents {
+    font-size: 25px;
+    width:auto;
+    bottom: 200px;
+}
+.content-titles {
+    font-weight: bold;
+}
+.content {
+    font-style: italic;
+}
+.contents-table{
+    bottom:200px;
+}
+td {
+    padding: 5px;
+}
+
+.site-links {
+    margin-top: 100px;
+    display:grid;
+    grid-template-rows: repeat(1, 300px);
+    grid-template-columns: repeat(6, 370px);
+    gap: 12px;
+}
+#historylink:hover, #attractionslink:hover, #museumslink:hover, #naturelink:hover, #popularlink:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease-out;
+}
+#historylink, #attractionslink, #museumslink, #naturelink, #popularlink {
+    text-align: center;
+    background-color: darkblue;
+    color:white;
+    border-radius: 10px;
+}
+.homebutton {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 10px;
+    font-size: 20px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+}
+#timeline {
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    color: white;
+
+}
+
+#firstevent, #secevent, #thirdevent, #fourevent {   
+    width: 400px;
+    height: 150px;
+    font-size: 25px;
+    background-color: tan;
+    border-radius: 5px;
+    padding: 5px;
+    left: 50%;
+}
+#firstevent:hover , #secevent:hover, #thirdevent:hover, #fourevent:hover {
+    transform: scale(1.1);
+    transition: 0.2s ease-out;
+}
+.historybuttons {
+    position: absolute;
+    top: 275px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+}
+#firstfact, #secfact, #thirdfact, #fourfact {
+    width: 350px;
+    height: 200px;
+    font-size: 35px;
+    background-color: lightgray;
+    border-radius: 5px;
+    padding: 5px;
+    left: 50%;
+    visibility: hidden;
+}
+.attractionscontent {
+    text-align: center;
+    display:grid;
+    grid-template-rows: repeat(1, 300px);
+    grid-template-columns: repeat(3, 30%);
+    gap: 12px;
+    left: 10%;
+}
+#attraction1, #attraction2, #attraction3 {
+    width: 500px;
+    height: 500px;
+    font-size: 25px;
+    background-color: lightgray;
+    border-radius: 15px;
+    padding: 5px;
+}
+.naturecontainer {
+    text-align: center;
+    display:grid;
+    grid-template-rows: repeat(1, 300px);
+    grid-template-columns: repeat(3, 30%);
+    gap: 12px;
+    left: 15%;
+    
+}
+.nature1, .nature2, .nature3 {
+    width: 500px;
+    height: 600px;
+    font-size: 25px;
+    background-color: gray;
+    border-radius: 15px;
+    padding: 5px;
+
+}
